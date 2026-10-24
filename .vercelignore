@@ -1,0 +1,9 @@
+# Static deploy only: the game server (WebSockets, in-memory tables) cannot
+# run on Vercel — it needs a long-lived process. Vercel hosts the client +
+# classroom; live tables connect to a real server via the lobby address field.
+server.js
+test
+node_modules
+package.json
+package-lock.json
+README.md

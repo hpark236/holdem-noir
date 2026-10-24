@@ -1,0 +1,13 @@
+{
+  "name": "holdem-noir",
+  "version": "1.0.0",
+  "description": "Multiplayer no-limit Texas Hold'em with join codes and bots. Noir minimalist UI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/eval.test.js && node test/game.test.js && node test/tourney.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
